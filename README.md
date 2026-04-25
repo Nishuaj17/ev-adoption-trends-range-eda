@@ -1,6 +1,25 @@
-# Exploratory Data Analysis of Electric Vehicle Adoption Trends and Range Performance
+# ⚡ Electric Vehicle Adoption & Infrastructure Analysis
 
-## Project Overview
+A data-driven exploratory analysis of 130K+ electric vehicle records to understand adoption trends, manufacturer dominance, range performance, and infrastructure implications.
+
+---
+
+## 📌 Problem Statement
+
+Electric vehicle adoption is rapidly increasing, but understanding its distribution across manufacturers, geographies, and technology types is critical for infrastructure planning and policy decisions.
+
+This project aims to analyze:
+
+- EV adoption trends over time  
+- BEV vs PHEV market shift  
+- Manufacturer and model dominance  
+- Geographic concentration of EV usage  
+- Impact of electric range on adoption  
+- Policy-related CAFV eligibility patterns  
+
+---
+
+## 📊 Project Overview
 
 This project explores electric vehicle (EV) adoption patterns using Electric Vehicle Population Data through Exploratory Data Analysis (EDA).
 
@@ -12,72 +31,87 @@ The analysis investigates:
 - Electric range performance across manufacturers  
 - Data quality anomalies and corrected trend analysis  
 - CAFV (Clean Alternative Fuel Vehicle) eligibility patterns  
-- Model-level adoption dynamics
+- Model-level adoption dynamics  
 
-This project was developed as a portfolio-ready data analytics case study.
-
----
-
-## Dataset
-
-Dataset: Electric Vehicle Population Data  
-Source: Kaggle
-
-- Records: 130,443  
-- Features: 17
+This project is designed as a **portfolio-ready data analytics case study**.
 
 ---
 
-## Tech Stack
+## 📂 Dataset
+
+- **Dataset:** Electric Vehicle Population Data  
+- **Source:** Kaggle  
+- **Records:** 130,443  
+- **Features:** 17  
+
+---
+
+## 🛠️ Tech Stack
 
 - Python  
 - Pandas  
 - NumPy  
 - Matplotlib  
 - Seaborn  
-- Jupyter Notebook
+- Jupyter Notebook  
 
 ---
 
-## Key Questions Explored
+## ❓ Key Questions Explored
 
-1. Which manufacturers dominate EV adoption?
-
-2. Is the market shifting toward BEVs over PHEVs?
-
-3. How is EV adoption distributed geographically?
-
-4. Has electric range improved over time?
-
-5. Does higher range relate to stronger adoption?
-
-6. How do policy-related CAFV eligibility patterns vary?
+1. Which manufacturers dominate EV adoption?  
+2. Is the market shifting toward BEVs over PHEVs?  
+3. How is EV adoption distributed geographically?  
+4. Has electric range improved over time?  
+5. Does higher range relate to stronger adoption?  
+6. How do CAFV eligibility patterns vary across manufacturers?  
 
 ---
 
-## Major Findings
+## 🔑 Key Insights
+
+- Tesla dominates EV adoption with the highest registrations and strong range performance.  
+- The market is clearly shifting toward Battery Electric Vehicles (BEVs).  
+- EV adoption is heavily concentrated in a few urban regions.  
+- Electric range has improved significantly over time after cleaning anomalies.  
+- A large portion of CAFV eligibility is marked as "unknown", indicating data gaps.  
+- Adoption is driven by a small number of high-volume manufacturers and models.  
+
+---
+
+## 💼 Business Impact
+
+- Helps plan EV charging infrastructure deployment  
+- Supports policymakers in identifying high-demand EV regions  
+- Provides insights into manufacturer competitiveness  
+- Helps forecast transition from hybrid to fully electric vehicles  
+- Assists in infrastructure readiness planning for future EV growth  
+
+---
+
+## 📈 Major Findings
 
 ### Market Concentration
-Tesla emerged as the dominant manufacturer by registrations, while adoption is driven by a relatively small number of major manufacturers.
+Tesla emerged as the dominant manufacturer, with adoption concentrated among a small number of brands.
 
 ### Technology Transition
-Recent growth is increasingly driven by Battery Electric Vehicles, suggesting stronger full-electrification momentum.
+The market is rapidly shifting toward Battery Electric Vehicles (BEVs), indicating strong electrification momentum.
 
 ### Geographic Concentration
-EV adoption appears clustered in specific cities and counties, with implications for infrastructure planning.
+EV adoption is highly concentrated in specific urban regions, suggesting infrastructure clustering.
 
 ### Range Performance
-After correcting zero-value anomalies, BEV range performance shows strong long-term improvement.
+After correcting zero-value anomalies, BEV range performance shows strong improvement over time.
 
 ### Data Quality Insight
-Zero-value electric range records created major distortions and required anomaly investigation and cleaning.
+Zero-range values significantly distorted early analysis and required careful cleaning and correction.
 
 ### Policy Insight
-CAFV eligibility patterns vary across manufacturers and include a substantial unresolved eligibility-unknown segment.
+CAFV eligibility patterns vary widely across manufacturers, with a large "unknown" classification segment.
 
 ---
 
-## Key Visualizations
+## 📊 Key Visualizations
 
 ### EV Adoption Trend by Model Year
 ![Adoption Trend](visuals/adoption_trend_year.png)
@@ -95,24 +129,35 @@ CAFV eligibility patterns vary across manufacturers and include a substantial un
 ---
 
 ### Corrected BEV Range Trend
-![Corrected Range](visuals/range_trend_cleaned.png)
+![Range Trend](visuals/range_trend_cleaned.png)
 
 ---
 
-## Project Structure
+## 🧠 What I Learned
+
+- Real-world datasets contain hidden anomalies that significantly affect analysis  
+- Data cleaning can completely change analytical conclusions  
+- EV adoption is highly concentrated across geography and manufacturers  
+- Visualization is essential for storytelling in data analysis  
+- Structured EDA helps uncover both technical and business insights  
+
+---
+
+## 📁 Project Structure
 
 ```text
 EDA_Project/
 │
 ├── data/
-│   └── Electric_Vehicle_Population_Data.
+│   └── Electric_Vehicle_Population_Data.csv
 │
 ├── visuals/
 │   ├── top_manufacturers.png
 │   ├── adoption_trend_year.png
 │   ├── bev_phev_trend.png
 │   ├── top_models.png
-│   └── range_trend_cleaned.png
+│   ├── range_trend_cleaned.png
+│   └── top_cities.png
 │
 ├── reports/
 │   └── findings.md
@@ -120,32 +165,6 @@ EDA_Project/
 ├── notebooks/
 │   └── ev_analysis.ipynb
 │
-└── README.md
-```
-
----
-
-## Limitations
-
-- Some records contained placeholder zero-range values that required filtering.
-
-- CAFV eligibility contains an unresolved “eligibility unknown” segment.
-
-- Adoption drivers such as pricing, incentives and charging availability were not included in the dataset.
-
----
-
-## Future Work
-
-Potential extensions include:
-
-- EV demand forecasting  
-- Geospatial charging infrastructure analysis  
-- Predictive modeling for adoption trends  
-- Charging network optimization
-
----
-
-## Author
-
-EDA project focused on electric mobility analytics.
+├── requirements.txt
+├── README.md
+└── .gitignore
